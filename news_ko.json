@@ -1,5 +1,21 @@
 [
     {
+        "title": "패치 노트 - 업데이트 44.2",
+        "summary": "업데이트 44.2에서 신규 기능 및 개선 사항을 만나보세요.",
+        "postId": "11419",
+        "category": "patch_notes",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-11-30 11:24:48",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/whqqMH7l.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261130/whqqMH7l_thumb.jpg",
+        "source": "官网 · PC / 主机",
+        "newsUrl": "https://pubg.com/ko/news/11419"
+    },
+    {
         "title": "THE SQUAD feat. IVE",
         "summary": "",
         "postId": "11404",

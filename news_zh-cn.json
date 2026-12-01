@@ -1,5 +1,21 @@
 [
     {
+        "title": "44.2版本更新公告",
+        "summary": "在44.2版本更新中体验新功能和优化内容吧！",
+        "postId": "11419",
+        "category": "patch_notes",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-01 03:39:44",
+        "displayTime": "2026-12-01 06:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/vtnSBrFr.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/vtnSBrFr_thumb.jpg",
+        "source": "官网 · PC / 主机",
+        "newsUrl": "https://pubg.com/zh-cn/news/11419"
+    },
+    {
         "title": "THE SQUAD feat.IVE",
         "summary": "THE SQUAD feat.IVE",
         "postId": "11404",
