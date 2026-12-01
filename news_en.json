@@ -1,5 +1,21 @@
 [
     {
+        "title": "THE SQUAD feat. IVE",
+        "summary": "",
+        "postId": "11404",
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-11-17 01:15:49",
+        "displayTime": "2026-12-01 05:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/XdsHA7lL.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261117/XdsHA7lL_thumb.jpg",
+        "source": "官网 · PC / 主机",
+        "newsUrl": "https://pubg.com/en/news/11404"
+    },
+    {
         "title": "PUBG x IVE Collaboration Model Improvements",
         "summary": "",
         "postId": "11414",

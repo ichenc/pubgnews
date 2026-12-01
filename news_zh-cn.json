@@ -1,5 +1,21 @@
 [
     {
+        "title": "THE SQUAD feat.IVE",
+        "summary": "THE SQUAD feat.IVE",
+        "postId": "11404",
+        "category": "notice",
+        "labels": [
+            "label_pc",
+            "label_console"
+        ],
+        "createdAt": "2026-12-01 03:30:26",
+        "displayTime": "2026-12-01 05:00:00",
+        "imageUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/7tqpXMet.jpg",
+        "thumbUrl": "https://wstatic-prod-boc.krafton.com/common/content/news/20261201/7tqpXMet_thumb.jpg",
+        "source": "官网 · PC / 主机",
+        "newsUrl": "https://pubg.com/zh-cn/news/11404"
+    },
+    {
         "title": "PUBG x IVE 联动道具建模优化公告",
         "summary": "PUBG x IVE 联动道具建模优化公告",
         "postId": "11414",
